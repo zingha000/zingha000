@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3&height=200&section=header&text=ACEP%20EGA&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Fullstack%20Developer%20%7C%20Information%20Systems%20Student&descSize=18&descAlignY=58&descColor=ffffff"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:C4E2F5,100:1591DC&height=200&section=header&text=ACEP%20EGA&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=Fullstack%20Developer%20%7C%20Information%20Systems%20Student&descSize=18&descAlignY=58&descColor=ffffff"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1591DC&center=true&vCenter=true&width=600&height=60&lines=Building+real+products+end-to-end;Android+%7C+Laravel+%7C+AI+Automation;Top+159+of+600%2B+at+Garuda+Hacks+7.0)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=1591DC&center=true&vCenter=true&width=600&height=60&lines=Building+real+products+end-to-end;Android+%7C+Laravel+%7C+AI+Automation;Top+159+of+600%2B+at+Garuda+Hacks+7.0;Open+for+internship+%26+collaboration)](https://git.io/typing-svg)
 
 <br/>
 
@@ -31,7 +31,7 @@ I build real products — from Android apps to web systems and AI-powered tools.
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-4BB8FA?style=flat-square&logo=expo&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-1591DC?style=flat-square&logo=expo&logoColor=white)
 
 **Web & Backend**
 
@@ -45,6 +45,7 @@ I build real products — from Android apps to web systems and AI-powered tools.
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-1591DC?style=flat-square&logo=supabase&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Claude AI](https://img.shields.io/badge/Claude_AI-1591DC?style=flat-square&logo=anthropic&logoColor=white)
 
 ---
 
@@ -53,11 +54,7 @@ I build real products — from Android apps to web systems and AI-powered tools.
 <div align="center">
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=zingha000&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1591DC&icon_color=4BB8FA&text_color=ffffff&count_private=true&border_radius=12"/>
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=zingha000&theme=tokyonight&hide_border=true&background=0D1117&ring=1591DC&fire=4BB8FA&currStreakLabel=1591DC&border_radius=12"/>
-
-<br/><br/>
-
-<img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zingha000&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1591DC&text_color=ffffff&border_radius=12"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zingha000&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1591DC&text_color=ffffff&border_radius=12"/>
 
 </div>
 
@@ -67,7 +64,18 @@ I build real products — from Android apps to web systems and AI-powered tools.
 
 <div align="center">
 
-[![Acep Ega github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=zingha000&bg_color=0D1117&color=4BB8FA&line=1591DC&point=C4E2F5&area=true&hide_border=true&radius=12)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=zingha000&bg_color=0D1117&color=4BB8FA&line=1591DC&point=C4E2F5&area=true&hide_border=true&radius=12)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+---
+
+### Featured Projects
+
+<div align="center">
+
+[![FindFutsall](https://github-readme-stats.vercel.app/api/pin/?username=zingha000&repo=findfutsal&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1591DC&icon_color=4BB8FA&text_color=ffffff&border_radius=12)](https://github.com/zingha000/findfutsal)
+[![Portofolio](https://github-readme-stats.vercel.app/api/pin/?username=zingha000&repo=portofolio&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=1591DC&icon_color=4BB8FA&text_color=ffffff&border_radius=12)](https://github.com/zingha000/portofolio)
 
 </div>
 
@@ -80,6 +88,6 @@ I build real products — from Android apps to web systems and AI-powered tools.
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3&height=120&section=footer&animation=twinkling"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1591DC,100:C4E2F5&height=120&section=footer&animation=twinkling"/>
 
 </div>
